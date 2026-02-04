@@ -28,9 +28,9 @@ Both have separate instructions, although dependencies are mostly same so having
 Object detection is a computer vision technique that identifies and locates objects within digital images and videos. It goes beyond simple image recognition by not only identifying what objects are present but also pinpointing their locations with bounding boxes.
 
 For Object detection we experimented with three detection models:
-1. [**EdgeYOLO**](https://github.com/LSH9832/edgeyolo/blob/main/README_EN.md): Specifically designed loss function improves the model's precision when detecting small object; also utilizes an anchor-free strategy,  educing post-processing computational complexity
+1. [**EdgeYOLO**](https://github.com/LSH9832/edgeyolo/blob/main/README_EN.md): Specifically designed loss function improves the model's precision when detecting small object; also utilizes an anchor-free strategy, reducing post-processing computational complexity
 2. [**CEASC**](https://github.com/Cuogeihong/CEASC.git): Uses sparse convolutions to reduce computational complexity by focusing computations on foreground areas, reducing computational cost
-3. [**Yolov8**](https://github.com/ultralytics/ultralytics): Achieves a strong balance between high detection accuracy and low inference tim; has a large active developer community enabling widespread adaptation
+3. [**Yolov8**](https://github.com/ultralytics/ultralytics): Achieves a strong balance between high detection accuracy and low inference time; has a large active developer community enabling widespread adaptation
 
 
 ### Tracking Algorithms
@@ -49,7 +49,7 @@ For Object tracking we experimented with five tracking algorithms:
 1. **OS**: Ubuntu 20.04 LTS (recommended)
 2. **Python**: >= 3.7
 3. **Conda**: [Install Anaconda](https://www.anaconda.com/docs/getting-started/anaconda/install) (recommended version: **23.7.4**)
-4. **GPU**: For training at least 24 GB VRAM GPU(e.g., RTX4090) will suffice, while for inference there is no constrains although a device with GPU memory >=8 is highly recommended
+4. **GPU**: For training at least 24 GB VRAM GPU(e.g., RTX4090) will suffice, while for inference there are no constraints although a device with GPU memory >=8 is highly recommended
 5. **CUDA**: CUDA 11.X is being used for most of the project (11.6 recommended) [Install CUDA](https://developer.nvidia.com/cuda-11-6-0-download-archive)
 
 ## 📁 Project Structure
